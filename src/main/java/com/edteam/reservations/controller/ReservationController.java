@@ -13,8 +13,8 @@ import org.springframework.web.bind.annotation.*;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
-@RestController
-@RequestMapping("/reservation")
+//@RestController
+//@RequestMapping("/reservation")
 @Validated
 public class ReservationController implements ReservationResource {
 
@@ -48,7 +48,6 @@ public class ReservationController implements ReservationResource {
     public Mono<ReservationDTO> update(@PathVariable Long id, @RequestBody ReservationDTO reservation) {
         LOGGER.info("Updating a reservation with {}", id);
         return service.update(id, reservation);
-
     }
 
     @DeleteMapping("/{id}")
